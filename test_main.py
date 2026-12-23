@@ -1,15 +1,17 @@
 from fastapi.testclient import TestClient
 from main import app
 
-client = TestClient()
+client = TestClient(app)
 
 def test_home():
     response = client.get("/")
-    assert response.status_code == 20
+
+    assert response.status_code == 200
     assert response.json() == {
-        "message": "Welcome to FastAPI"
+        "message": "Welcome to fastapi"
     }
 
 def test_employees():
     response = client.get("/employees")
-    assert response.status_Code == 200
+     
+    assert response.status_code == 200
