@@ -8,7 +8,9 @@ def test_home():
 
     assert response.status_code == 200
     assert response.json() == {
-        "message": "Welcome to fastapi"
+        "message": "Welcome to fastapi",
+        "status": "Updated successfully",
+        "deployment": "Automatic deployment"
     }
 
 def test_employees():
