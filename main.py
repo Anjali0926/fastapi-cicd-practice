@@ -8,7 +8,7 @@ def home():
         "message": "Welcome to fastapi",
         "status": "Updated successfully",
         "deployment": "Automatic deployment"
-            }
+    }
 
 
 @app.get("/employees")
